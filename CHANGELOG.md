@@ -2,6 +2,12 @@
 
 Versions follow [semantic versioning](https://semver.org). Docker images are tagged `latest` (the newest release), `<version>`, `<major>.<minor>` and `<major>` (for a release tag such as `v0.2.0`), and `dev` (the latest test build from the development repository).
 
+## 0.3.3 (2026-12-20)
+
+### Changed
+- Updated the pinned dependencies: annotated-doc 0.0.7, certifi 2026.11.20, cryptography 51.0.1, fastapi 0.168.3, httpx 0.29.0, idna 3.22, opentelemetry-api 1.46.2, pydantic 2.14.4, pydantic-core 2.50.5, pyspnego 0.13.0, python-multipart 0.0.36, PyYAML 6.0.5 and uvicorn 0.58.0.
+- The release workflow uses softprops/action-gh-release v3.0.6.
+
 ## 0.3.2 (2026-11-12)
 
 ### Changed
